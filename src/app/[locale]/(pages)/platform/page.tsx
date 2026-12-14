@@ -3,7 +3,15 @@ import { buildPageMetadata } from "@/lib/page-metadata";
 import { getScopedI18n, setStaticParamsLocale } from "@/packages/locales/server";
 import { Monitor, Network } from "lucide-react";
 import type { Metadata } from "next";
-import { Tecnologia, TextCarousel } from "./components";
+import {
+  Agenti,
+  Costruzione,
+  DeepDiveNav,
+  FurtherReading,
+  Interrogazione,
+  Tecnologia,
+  TextCarousel,
+} from "./components";
 
 export async function generateMetadata({
   params,
@@ -47,6 +55,12 @@ const PlatformPage = async ({ params }: { params: Promise<{ locale: string }> })
       </div>
 
       <TextCarousel />
+
+      <DeepDiveNav />
+      <Costruzione />
+      <Interrogazione />
+      <Agenti />
+      <FurtherReading />
     </main>
   );
 };

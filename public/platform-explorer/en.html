@@ -42,7 +42,7 @@
   .eyebrow{font-family:"JetBrains Mono",monospace;font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--sage-deep)}
   .eyebrow .mv{color:var(--ink-faint)}
   h1{font-family:"Fraunces",serif;font-weight:400;font-size:clamp(19px,2.1vw,27px);letter-spacing:.01em;line-height:1.15;color:var(--forest)}
-  h1 em{font-style:italic;color:var(--terracotta)}
+  h1 em{font-style:normal;color:var(--sage-deep)}
 
   /* ============ stage ============ */
   .stagewrap{position:relative;z-index:1;flex:1;overflow:auto;display:flex}
@@ -255,7 +255,7 @@ header{padding-right:110px}
 <header>
   <div class="brandline">
     <div class="eyebrow"><span class="mv">Isagog&nbsp;·&nbsp;</span>The platform</div>
-    <h1><em>EXTRACT</em> your knowledge. Then <em>QUERY IT</em>.</h1>
+    <h1><em>Extract</em> your knowledge. Then <em>query it</em>.</h1>
   </div>
 </header>
 
@@ -310,7 +310,7 @@ header{padding-right:110px}
     <div class="node" id="n_ext" data-info="reader" style="left:262px;top:130px;width:195px;height:192px;--ac:var(--know)">
       <div class="role">extraction <span class="info">i</span></div>
       <h3>Extractor</h3>
-      <div class="sub">finds entities &amp; relations — guided by the blueprint</div>
+      <div class="sub">finds entities, relations &amp; frames — guided by the blueprint</div>
       <div class="snippet">…the <span class="ent e-art" id="e1"><span class="tag">Artist</span>Andrea Pazienza</span> retrospective <span class="ent e-exh" id="e2"><span class="tag">Exhibition</span>“Total Comics”</span> opens in <span class="ent e-spc" id="e3"><span class="tag">Space</span>Gallery&nbsp;5</span>…</div>
       <div class="reader-cap">propose → you confirm → commit</div>
     </div>
@@ -342,7 +342,7 @@ header{padding-right:110px}
       <span class="kbcount"><b id="factcount">128</b> facts</span>
       <h3>Knowledge Graph</h3>
       <div class="kbsplit">
-        <div class="kbrow"><div class="lb">graph · every fact has a name and a source</div>
+        <div class="kbrow"><div class="lb">graph · queried step by step</div>
           <svg id="minigraph" width="220" height="72" viewBox="0 0 220 72">
             <line class="ge" x1="34" y1="42" x2="106" y2="24"/>
             <line class="ge" x1="106" y1="24" x2="182" y2="50"/>
@@ -552,7 +552,8 @@ const INFO={
       <div class="side yes"><div class="lb">with your blueprint</div>
         <ul><li>Andrea Pazienza → <b>Artist</b></li><li>Gallery 5 → <b>Space</b></li><li>“Total Comics” → <b>Exhibition</b></li><li>+ <b>displays · locatedIn</b></li></ul></div>
     </div>
-    <p>Nothing enters the knowledge base unreviewed: every fact is <b>propose → confirm → commit</b>, with a person in the loop and provenance kept.</p>`},
+    <p>Nothing enters the knowledge base unreviewed: every fact is <b>propose → confirm → commit</b>, with a person in the loop and provenance kept.</p>
+    <p>Beyond things, the Extractor recognises <b>situations</b>: who buys, lends, restores, in what roles. These are <b>frames</b>, event schemas with their participants and circumstances, described in a frame ontology linked to FrameNet.</p>`},
   semantic:{c:'var(--know)',k:'vector database · beyond exact words',t:'Semantic similarity',h:`
     <p>Not all recall can rely on exact matches. Every fact is also converted into a <b>vector of meaning</b>, so a question phrased differently still finds the right facts.</p>
     <div class="exbox"><div class="lb">same idea, different words</div>
@@ -564,6 +565,7 @@ const INFO={
     <div class="exbox"><div class="lb">a fact, as stored</div>
       <div class="code"><span class="s">:Andrea_Pazienza</span> <span class="p">creates</span> <span class="o">:Total_Comics</span> ;<br><span class="s">:Total_Comics</span> <span class="p">locatedIn</span> <span class="o">:Gallery_5</span> .</div></div>
     <p><b>Live, not frozen.</b> Facts are corrected, added or retracted in place — no retraining, no waiting on a model vendor. And because facts are named, every answer <b>traces back to its sources</b>.</p>
+    <p><b>Queried step by step.</b> Nobody needs to know SPARQL: an agent looks up the entities named in the question, checks their properties, tries the paths that connect them, and only then writes the query. Every step is recorded, and if the graph doesn't hold the answer, it says so.</p>
     <div class="dr-next">next → click <b onclick="openInfo('semantic')">Semantic similarity</b> — its twin for meaning</div>`},
   data:{c:'var(--know)',k:'databases · systems you already run',t:'Structured data',h:`
     <p>Not all knowledge is prose. Business systems, catalogues, spreadsheets and databases already hold <b>clean, current facts</b>: the platform connects them to the Knowledge Blueprint instead of making you copy them over by hand.</p>
