@@ -3,7 +3,7 @@ import { getScopedI18n } from "@/packages/locales/server";
 import { Bug, Gauge, SlidersHorizontal, BrainCircuit } from "lucide-react";
 
 export const Agenti = async () => {
-  const t = await getScopedI18n("platform.deepDive.agenti");
+  const t = await getScopedI18n("blog.deepDive.agenti");
 
   const features = [
     { icon: SlidersHorizontal, title: t("a1.title"), body: t("a1.body") },
@@ -16,7 +16,7 @@ export const Agenti = async () => {
     <section id="agenti" className="scroll-anchor bg-visione px-6 py-20">
       <div className="mx-auto max-w-[1224px]">
         <SectionHeading
-          as="h2"
+          as="h1"
           tone="dark"
           eyebrow={t("eyebrow")}
           title={

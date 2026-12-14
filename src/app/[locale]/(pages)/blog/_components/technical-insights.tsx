@@ -2,8 +2,8 @@ import { LocaleLink } from "@/app/_components/custom/locale-link";
 import { ONTOLOGY_SITE_URL, ontologySiteUrl } from "@/lib/ontology-site";
 import { getCurrentLocale, getScopedI18n } from "@/packages/locales/server";
 import { ArrowUpRight } from "lucide-react";
-import { cn } from "@/lib/utils";
 import type { ReactNode } from "react";
+import { DEEP_DIVE_LINKS } from "./deep-dives/deep-dive-page";
 
 const CARD_CLASS = "group flex flex-col gap-3 rounded-[5px] border border-card-border bg-paper p-6";
 
@@ -31,15 +31,22 @@ const CardBody = ({ item }: { item: Insight }): ReactNode => (
 
 /**
  * Technical deep dives: resources that live outside the article list — the
- * ontology minisite (another origin, so a plain anchor with an external-link
- * icon) and the on-prem LLM sizing tool (a page on this site). Stacked on the
- * Insights page; side by side where the platform page closes its deep dives.
+ * three platform deep dives and the on-prem LLM sizing tool (pages on this
+ * site) and the ontology minisite (another origin, so a plain anchor with an
+ * external-link icon).
  */
-export const TechnicalInsights = async ({ layout = "stack" }: { layout?: "stack" | "grid" }) => {
+export const TechnicalInsights = async () => {
   const t = await getScopedI18n("blog.technical");
   const locale = await getCurrentLocale();
 
   const items: Insight[] = [
+    ...DEEP_DIVE_LINKS.map(({ href, card }) => ({
+      href,
+      external: false,
+      eyebrow: t(`${card}.eyebrow`),
+      title: t(`${card}.title`),
+      description: t(`${card}.description`),
+    })),
     {
       href: ontologySiteUrl(locale),
       external: true,
@@ -57,7 +64,7 @@ export const TechnicalInsights = async ({ layout = "stack" }: { layout?: "stack"
   ];
 
   return (
-    <div className={cn("w-full gap-5", layout === "grid" ? "grid md:grid-cols-2" : "flex flex-col")}>
+    <div className="flex w-full flex-col gap-5">
       {items.map((item) =>
         item.external ? (
           <a key={item.href} href={item.href} className={CARD_CLASS}>

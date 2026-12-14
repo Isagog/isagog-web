@@ -15,6 +15,10 @@ const TOP_LEVEL_PATHS = [
   { path: "/blog", priority: 0.8, changeFrequency: "monthly" as const },
   // Standalone page under /blog, not an MDX article; its figures are revised monthly.
   { path: "/blog/on-prem-llm-sizing", priority: 0.7, changeFrequency: "monthly" as const },
+  // The three platform deep dives: standalone pages under /blog.
+  { path: "/blog/building-the-graph", priority: 0.7, changeFrequency: "monthly" as const },
+  { path: "/blog/querying-the-graph", priority: 0.7, changeFrequency: "monthly" as const },
+  { path: "/blog/agents", priority: 0.7, changeFrequency: "monthly" as const },
   { path: "/contact", priority: 0.7, changeFrequency: "monthly" as const },
   { path: "/careers", priority: 0.6, changeFrequency: "monthly" as const },
 ];
