@@ -397,7 +397,7 @@ export default {
   blog: {
     heading: "Insights",
     technical: {
-      heading: "Technical deep dives",
+      heading: "Methods and techniques",
       ontology: {
         title: "Isagog ontologies",
         description:

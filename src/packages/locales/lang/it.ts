@@ -400,7 +400,7 @@ export default {
   blog: {
     heading: "Approfondimenti",
     technical: {
-      heading: "Approfondimenti tecnici",
+      heading: "Metodi e tecniche",
       ontology: {
         title: "Le ontologie Isagog",
         description:
