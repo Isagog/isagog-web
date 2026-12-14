@@ -12,7 +12,7 @@ const ROUTES = ["", "approach", "platform", "project", "blog", "contact", "musei
 
 const SLUG_ROUTES = [
   ["project", ["maxxi-case-study", "manifesto-case-study", "teleperformance-case-study"]],
-  ["blog", ["article-1", "article-2", "article-3", "article-4", "article-5"]],
+  ["blog", ["article-1", "article-2", "article-3", "article-4", "article-5", "on-prem-llm-sizing", "building-the-graph", "querying-the-graph", "agents"]],
 ];
 
 const missing = [];

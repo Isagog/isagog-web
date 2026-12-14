@@ -5,7 +5,7 @@ import { getCurrentLocale, getScopedI18n } from "@/packages/locales/server";
 import { Database, FileSpreadsheet, FileText } from "lucide-react";
 
 export const Costruzione = async () => {
-  const t = await getScopedI18n("platform.deepDive.costruzione");
+  const t = await getScopedI18n("blog.deepDive.costruzione");
   const locale = await getCurrentLocale();
 
   const frames = [
@@ -16,10 +16,10 @@ export const Costruzione = async () => {
   ];
 
   return (
-    <section id="costruzione" className="scroll-anchor bg-tecnologia px-6 pt-14 pb-20">
+    <section id="costruzione" className="scroll-anchor bg-tecnologia px-6 py-20">
       <div className="mx-auto max-w-[1224px]">
         <SectionHeading
-          as="h2"
+          as="h1"
           eyebrow={t("eyebrow")}
           title={
             <>

@@ -356,13 +356,83 @@ export default {
     mobileNotice:
       "Il diagramma interattivo della piattaforma non è disponibile su schermi piccoli.",
     mobileCta: "Visita questa pagina da tablet o computer per esplorarlo",
-    deepDive: {
-      nav: {
-        label: "APPROFONDIMENTI",
-        costruzione: "Costruire il grafo",
-        interrogazione: "Interrogare il grafo",
-        agenti: "Gli agenti",
+  },
+  textCarousel: {
+    dotLabel: "Vai alla slide {n}",
+    slide1: {
+      title: "Knowledge Augmented Generation",
+      subtitle: "Oltre la RAG: risposte fondate su fatti, non solo su testi",
+      point1:
+        "Gli agenti analitici leggono i tuoi documenti e li trasformano in un [grafo di conoscenza](onto:reasoning): entità, fatti, relazioni.",
+      point2:
+        "Il grafo lavora insieme alla ricerca vettoriale: la precisione del ragionamento più l'ampiezza della ricerca.",
+      point3:
+        "Le risposte sono generate dal modello linguistico, ma ancorate e verificate sui fatti del grafo.",
+    },
+    slide2: {
+      title: "Agenti su misura, senza codice",
+      subtitle: "Definisci e orchestri i tuoi agenti in modalità no-code",
+      point1:
+        "Agenti che analizzano i documenti e popolano la conoscenza, agenti che cercano, agenti che dialogano.",
+      point2:
+        "Li componi e li coordini dall'interfaccia, senza scrivere una riga di codice.",
+      point3: "Ogni progetto ha i suoi agenti, i suoi strumenti, il suo spazio di lavoro.",
+    },
+    slide3: {
+      title: "Il controllo resta a te",
+      subtitle: "Trasparenza, sovranità e conformità fin dalla progettazione",
+      point1:
+        "Trasparenza: ogni risposta è verificabile — puoi ispezionare fonti, passaggi e strumenti usati dall'AI.",
+      point2:
+        "Sovranità dei dati: la piattaforma gira sulla tua infrastruttura, anche con modelli piccoli e aperti.",
+      point3:
+        "Conformità (EU AI Act, GDPR): accessi basati sui ruoli, autenticazione forte, dati isolati per ogni spazio di lavoro.",
+      point4:
+        "Costi sotto controllo: scegli i modelli, fissa i limiti d'uso, nessun vincolo con un fornitore.",
+    },
+  },
+  project: {
+    heading: "Progetti",
+    notFound: "Progetto non trovato",
+    backToProjects: "Torna ai progetti",
+    loadError: "Non è stato possibile caricare i progetti. Riprova più tardi.",
+  },
+  blog: {
+    heading: "Approfondimenti",
+    technical: {
+      heading: "Approfondimenti tecnici",
+      ontology: {
+        title: "Le ontologie Isagog",
+        description:
+          "Concetti intesi come prospettive che guidano il ragionamento dei modelli linguistici e del grafo di conoscenza: livelli, prospettive ed esploratore dei termini.",
       },
+      llmSizing: {
+        eyebrow: "Strumento interattivo · Ottobre 2026",
+        title: "Quale modello, su quale macchina",
+        description:
+          "Tenere l'IA in casa vuol dire scegliere un modello che stia sul vostro hardware. 27 modelli aperti a confronto con 14 configurazioni, dalla GPU desktop al nodo Blackwell: la memoria che serve e la velocità che ci si può attendere.",
+      },
+      building: {
+        eyebrow: "La piattaforma · 01",
+        title: "Dalle fonti al grafo",
+        description:
+          "Come si costruisce il grafo di conoscenza da fonti strutturate, semi-strutturate e testuali, e come i frame colgono le situazioni che i testi raccontano.",
+      },
+      querying: {
+        eyebrow: "La piattaforma · 02",
+        title: "Interrogare il grafo",
+        description:
+          "Domande in linguaggio naturale, agenti che esplorano il grafo passo per passo prima di scrivere la query, risposte che si possono ripercorrere.",
+      },
+      agents: {
+        eyebrow: "La piattaforma · 03",
+        title: "Agenti che si descrivono, non che si programmano",
+        description:
+          "L'editor low-code, l'ambiente di debug, il controllo di modelli e costi, una memoria fondata sull'ontologia.",
+      },
+    },
+    deepDive: {
+      next: "Approfondimento successivo",
       costruzione: {
         eyebrow: "APPROFONDIMENTO 01 · COSTRUIRE IL GRAFO",
         titleLine1: "Dalle fonti al grafo,",
@@ -459,73 +529,12 @@ export default {
         },
         closing: "Ogni progetto è uno spazio di lavoro versionato: agenti, strumenti, ontologie, attività pianificate e applicazioni dedicate stanno insieme, e insieme si spostano da un ambiente all'altro.",
       },
-      further: {
-        label: "PER ANDARE PIÙ A FONDO",
-        title: "I concetti che guidano il ragionamento, le macchine su cui gira.",
-      },
-    },
-  },
-  textCarousel: {
-    dotLabel: "Vai alla slide {n}",
-    slide1: {
-      title: "Knowledge Augmented Generation",
-      subtitle: "Oltre la RAG: risposte fondate su fatti, non solo su testi",
-      point1:
-        "Gli agenti analitici leggono i tuoi documenti e li trasformano in un [grafo di conoscenza](onto:reasoning): entità, fatti, relazioni.",
-      point2:
-        "Il grafo lavora insieme alla ricerca vettoriale: la precisione del ragionamento più l'ampiezza della ricerca.",
-      point3:
-        "Le risposte sono generate dal modello linguistico, ma ancorate e verificate sui fatti del grafo.",
-    },
-    slide2: {
-      title: "Agenti su misura, senza codice",
-      subtitle: "Definisci e orchestri i tuoi agenti in modalità no-code",
-      point1:
-        "Agenti che analizzano i documenti e popolano la conoscenza, agenti che cercano, agenti che dialogano.",
-      point2:
-        "Li componi e li coordini dall'interfaccia, senza scrivere una riga di codice.",
-      point3: "Ogni progetto ha i suoi agenti, i suoi strumenti, il suo spazio di lavoro.",
-    },
-    slide3: {
-      title: "Il controllo resta a te",
-      subtitle: "Trasparenza, sovranità e conformità fin dalla progettazione",
-      point1:
-        "Trasparenza: ogni risposta è verificabile — puoi ispezionare fonti, passaggi e strumenti usati dall'AI.",
-      point2:
-        "Sovranità dei dati: la piattaforma gira sulla tua infrastruttura, anche con modelli piccoli e aperti.",
-      point3:
-        "Conformità (EU AI Act, GDPR): accessi basati sui ruoli, autenticazione forte, dati isolati per ogni spazio di lavoro.",
-      point4:
-        "Costi sotto controllo: scegli i modelli, fissa i limiti d'uso, nessun vincolo con un fornitore.",
-    },
-  },
-  project: {
-    heading: "Progetti",
-    notFound: "Progetto non trovato",
-    backToProjects: "Torna ai progetti",
-    loadError: "Non è stato possibile caricare i progetti. Riprova più tardi.",
-  },
-  blog: {
-    heading: "Approfondimenti",
-    technical: {
-      heading: "Approfondimenti tecnici",
-      ontology: {
-        title: "Le ontologie Isagog",
-        description:
-          "Concetti intesi come prospettive che guidano il ragionamento dei modelli linguistici e del grafo di conoscenza: livelli, prospettive ed esploratore dei termini.",
-      },
-      llmSizing: {
-        eyebrow: "Strumento interattivo · Ottobre 2026",
-        title: "Quale modello, su quale macchina",
-        description:
-          "Tenere l'IA in casa vuol dire scegliere un modello che stia sul vostro hardware. 27 modelli aperti a confronto con 14 configurazioni, dalla GPU desktop al nodo Blackwell: la memoria che serve e la velocità che ci si può attendere.",
-      },
     },
     articles: {
       heading: "Articoli",
     },
     notFound: "Articolo non trovato",
-    backToBlog: "Torna al blog",
+    backToBlog: "Torna agli approfondimenti",
     nextArticle: "Prossimo articolo",
     loadError: "Non è stato possibile caricare gli articoli. Riprova più tardi.",
   },
@@ -1047,6 +1056,21 @@ export default {
       title: "Quale modello, su quale macchina — Isagog",
       description:
         "Quali modelli aperti girano sulla vostra infrastruttura e a che velocità, da una scheda gaming da 16 GB a un nodo Blackwell da 8 GPU. Strumento interattivo, ottobre 2026.",
+    },
+    deepDiveBuilding: {
+      title: "Dalle fonti al grafo — Isagog",
+      description:
+        "Come la piattaforma Isagog costruisce il grafo di conoscenza da fonti strutturate, semi-strutturate e testuali, con l'ontologia, i frame e la revisione degli esperti.",
+    },
+    deepDiveQuerying: {
+      title: "Interrogare il grafo — Isagog",
+      description:
+        "Domande in linguaggio naturale su un grafo di conoscenza: strumenti per il grafo, esplorazione iterativa, ricerca per similarità, risposte con le loro fonti.",
+    },
+    deepDiveAgents: {
+      title: "Gli agenti — Isagog",
+      description:
+        "Agenti definiti senza programmare: editor low-code, ambiente di debug, controllo di modelli e costi, memoria fondata sull'ontologia.",
     },
     contact: {
       title: "Contatti — Isagog",

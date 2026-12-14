@@ -4,13 +4,13 @@ import { getScopedI18n } from "@/packages/locales/server";
 import { Plug, Route, Search, Zap } from "lucide-react";
 
 export const Interrogazione = async () => {
-  const t = await getScopedI18n("platform.deepDive.interrogazione");
+  const t = await getScopedI18n("blog.deepDive.interrogazione");
 
   return (
     <section id="interrogazione" className="scroll-anchor bg-page px-6 py-20">
       <div className="mx-auto max-w-[1224px]">
         <SectionHeading
-          as="h2"
+          as="h1"
           eyebrow={t("eyebrow")}
           title={
             <>
