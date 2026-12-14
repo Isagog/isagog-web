@@ -42,7 +42,7 @@
   .eyebrow{font-family:"JetBrains Mono",monospace;font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--sage-deep)}
   .eyebrow .mv{color:var(--ink-faint)}
   h1{font-family:"Fraunces",serif;font-weight:400;font-size:clamp(19px,2.1vw,27px);letter-spacing:.01em;line-height:1.15;color:var(--forest)}
-  h1 em{font-style:italic;color:var(--terracotta)}
+  h1 em{font-style:normal;color:var(--sage-deep)}
 
   /* ============ stage ============ */
   .stagewrap{position:relative;z-index:1;flex:1;overflow:auto;display:flex}
@@ -255,7 +255,7 @@ header{padding-right:110px}
 <header>
   <div class="brandline">
     <div class="eyebrow"><span class="mv">Isagog&nbsp;·&nbsp;</span>La piattaforma</div>
-    <h1><em>ESTRAI</em> la tua conoscenza. Poi <em>INTERROGALA</em>.</h1>
+    <h1><em>Estrai</em> la tua conoscenza. Poi <em>interrogala</em>.</h1>
   </div>
 </header>
 
@@ -310,7 +310,7 @@ header{padding-right:110px}
     <div class="node" id="n_ext" data-info="reader" style="left:262px;top:130px;width:195px;height:192px;--ac:var(--know)">
       <div class="role">estrazione <span class="info">i</span></div>
       <h3>Estrattore</h3>
-      <div class="sub">trova entità e relazioni — guidato dalla mappa</div>
+      <div class="sub">trova entità, relazioni e frame — guidato dalla mappa</div>
       <div class="snippet">…la retrospettiva di <span class="ent e-art" id="e1"><span class="tag">Artist</span>Andrea Pazienza</span> <span class="ent e-exh" id="e2"><span class="tag">Exhibition</span>“Total Comics”</span> apre nella <span class="ent e-spc" id="e3"><span class="tag">Space</span>Galleria&nbsp;5</span>…</div>
       <div class="reader-cap">proponi → tu confermi → scrivi</div>
     </div>
@@ -342,7 +342,7 @@ header{padding-right:110px}
       <span class="kbcount"><b id="factcount">128</b> fatti</span>
       <h3>Grafo di Conoscenza</h3>
       <div class="kbsplit">
-        <div class="kbrow"><div class="lb">grafo · ogni fatto ha nome e fonte</div>
+        <div class="kbrow"><div class="lb">grafo · interrogato passo per passo</div>
           <svg id="minigraph" width="220" height="72" viewBox="0 0 220 72">
             <line class="ge" x1="34" y1="42" x2="106" y2="24"/>
             <line class="ge" x1="106" y1="24" x2="182" y2="50"/>
@@ -448,7 +448,7 @@ header{padding-right:110px}
         <span class="ochip rel">displays</span><span class="ochip rel">locatedIn</span><span class="ochip rel">createdBy</span><span class="ochip rel">…</span>
       </div>
       <div class="bp-effects">
-        <span>↑ dice al Lettore <b>cosa cercare</b></span>
+        <span>↑ dice all'Estrattore <b>cosa cercare</b></span>
         <span>↑ dà a ogni fatto <b>il suo posto nel grafo</b></span>
         <span>↑ dichiara <b>cosa può essere ricordato</b></span>
         <span>↑ la <b>lingua condivisa</b> di ogni agente</span>
@@ -535,7 +535,7 @@ const INFO={
       <div class="code"><span class="s">:Exhibition</span> <span class="p">è un tipo di</span> <span class="o">:Event</span><br><span class="s">:Exhibition</span> <span class="p">displays</span> <span class="o">:Artwork</span> <span class="p">(almeno una)</span></div></div>
     <h4>Una mappa, tre effetti profondi</h4>
     <div class="fx">
-      <div class="f" style="--fc:var(--know)"><h5>Plasma l'estrazione</h5><p>Il Lettore smette di etichettare generiche “persone e luoghi” e comincia a riconoscere i <b>tuoi</b> tipi di cose — Artist, Exhibition, Space — e le relazioni tra loro.</p></div>
+      <div class="f" style="--fc:var(--know)"><h5>Plasma l'estrazione</h5><p>L'Estrattore smette di etichettare generiche “persone e luoghi” e comincia a riconoscere i <b>tuoi</b> tipi di cose — Artist, Exhibition, Space — e le relazioni tra loro.</p></div>
       <div class="f" style="--fc:var(--know)"><h5>Plasma il grafo</h5><p>Ogni fatto entra tipizzato e connesso come il tuo dominio si aspetta, così le risposte risalgono a fatti espliciti — non a una parafrasi.</p></div>
       <div class="f" style="--fc:var(--trust)"><h5>Plasma la memoria</h5><p>Il sistema può ricordare solo ciò che la mappa dichiara ricordabile. Nessuna memoria inventata, e revisione precisa: ogni memoria ha un indirizzo esatto.</p></div>
     </div>
@@ -543,8 +543,8 @@ const INFO={
   docs:{c:'var(--know)',k:'dove si nasconde il valore',t:'Il tuo materiale non strutturato',h:`
     <p>Archivi, cataloghi, contratti, report, verbali di riunioni, wiki — gran parte della conoscenza organizzativa vive come <b>prosa su cui nessun sistema può agire</b>.</p>
     <p>La piattaforma legge queste fonti; restano esattamente dove sono. Ogni fatto estratto conserva un <b>riferimento alla sua origine</b>, così ogni risposta è verificabile fino alla pagina da cui proviene.</p>
-    <div class="dr-next">avanti → clicca <b onclick="openInfo('reader')">Il Lettore</b></div>`},
-  reader:{c:'var(--know)',k:'estrazione · lettura guidata',t:'Il Lettore — dalla prosa ai fatti',h:`
+    <div class="dr-next">avanti → clicca <b onclick="openInfo('reader')">l'Estrattore</b></div>`},
+  reader:{c:'var(--know)',k:'estrazione · lettura guidata',t:'L\'Estrattore — dalla prosa ai fatti',h:`
     <p>Un modello linguistico legge le tue fonti come le scorrerebbe un esperto di dominio. Ma la parte cruciale è <em>cosa gli si dice di cercare</em>: la <b>Mappa della Conoscenza guida il riconoscimento</b>.</p>
     <div class="cmp">
       <div class="side no"><div class="lb">senza una mappa</div>
@@ -552,18 +552,20 @@ const INFO={
       <div class="side yes"><div class="lb">con la tua mappa</div>
         <ul><li>Andrea Pazienza → <b>Artist</b></li><li>Galleria 5 → <b>Space</b></li><li>“Total Comics” → <b>Exhibition</b></li><li>+ <b>displays · locatedIn</b></li></ul></div>
     </div>
-    <p>Nulla entra nella base di conoscenza senza revisione: ogni fatto è <b>proponi → conferma → scrivi</b>, con una persona nel processo e la provenienza conservata.</p>`},
+    <p>Nulla entra nella base di conoscenza senza revisione: ogni fatto è <b>proponi → conferma → scrivi</b>, con una persona nel processo e la provenienza conservata.</p>
+    <p>Oltre alle cose, l'Estrattore riconosce le <b>situazioni</b>: chi acquista, presta, restaura, con quali ruoli. Sono i <b>frame</b>, schemi di evento con i loro partecipanti e le loro circostanze, descritti in un'ontologia dei frame collegata a FrameNet.</p>`},
   semantic:{c:'var(--know)',k:'database vettoriale · oltre le parole esatte',t:'Similarità semantica',h:`
     <p>Non tutto il richiamo può basarsi su corrispondenze esatte. Ogni fatto viene anche convertito in un <b>vettore di significato</b>, così una domanda formulata diversamente trova comunque i fatti giusti.</p>
     <div class="exbox"><div class="lb">stessa idea, parole diverse</div>
       <div class="code">“orario” <span class="p">≈</span> “apertura” <span class="o">0.88</span><br>“percorso” <span class="p">≈</span> “itinerario” <span class="o">0.92</span></div></div>
-    <p>Vive accanto al <b>grafo</b> del Grafo di Conoscenza, alimentato dallo stesso Lettore: due modi di ricordare lo stesso fatto, uno esatto e uno sfumato.</p>
+    <p>Vive accanto al <b>grafo</b> del Grafo di Conoscenza, alimentato dallo stesso Estrattore: due modi di ricordare lo stesso fatto, uno esatto e uno sfumato.</p>
     <div class="dr-next">avanti → clicca <b onclick="openInfo('kb')">Grafo di Conoscenza</b> — il suo gemello per i fatti esatti</div>`},
   kb:{c:'var(--know)',k:'fatti esatti · verificabili',t:'Il Grafo di Conoscenza',h:`
     <p>Un <b><a href="https://ontology.isagog.com/it/reasoning/" target="_top">grafo di conoscenza</a></b> (RDF, standard W3C aperti). Ogni fatto entra tipizzato dalla mappa, connesso agli altri, e <b>ha un nome</b>: si può citare, correggere, ritrattare — e conserva il riferimento alla fonte da cui proviene.</p>
     <div class="exbox"><div class="lb">un fatto, come è memorizzato</div>
       <div class="code"><span class="s">:Andrea_Pazienza</span> <span class="p">creates</span> <span class="o">:Total_Comics</span> ;<br><span class="s">:Total_Comics</span> <span class="p">locatedIn</span> <span class="o">:Gallery_5</span> .</div></div>
     <p><b>Vivo, non congelato.</b> I fatti si correggono, si aggiungono o si ritrattano sul posto — senza riaddestramento, senza attese da un fornitore di modelli. E poiché i fatti hanno un nome, ogni risposta <b>risale alle sue fonti</b>.</p>
+    <p><b>Interrogato passo per passo.</b> Nessuno deve conoscere SPARQL: un agente cerca le entità nominate nella domanda, ne guarda le proprietà, prova i percorsi che le collegano e solo allora scrive la query. Ogni passo resta registrato, e se il grafo non contiene la risposta, lo dice.</p>
     <div class="dr-next">avanti → clicca <b onclick="openInfo('semantic')">Similarità semantica</b> — il suo gemello per il significato</div>`},
   data:{c:'var(--know)',k:'database · sistemi che hai già',t:'I dati strutturati',h:`
     <p>Non tutta la conoscenza è prosa. Gestionali, cataloghi, fogli di calcolo e basi dati contengono già <b>fatti puliti e aggiornati</b>: la piattaforma li collega alla Mappa della Conoscenza invece di farteli ricopiare a mano.</p>
