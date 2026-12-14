@@ -423,7 +423,7 @@ export default {
       },
       agents: {
         eyebrow: "The platform · 03",
-        title: "Agents you describe, not agents you program",
+        title: "The agents",
         description:
           "The low-code editor, the debugging environment, control over models and costs, a memory grounded in the ontology.",
       },

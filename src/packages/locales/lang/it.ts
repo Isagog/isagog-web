@@ -426,7 +426,7 @@ export default {
       },
       agents: {
         eyebrow: "La piattaforma · 03",
-        title: "Agenti che si descrivono, non che si programmano",
+        title: "Gli agenti",
         description:
           "L'editor low-code, l'ambiente di debug, il controllo di modelli e costi, una memoria fondata sull'ontologia.",
       },
