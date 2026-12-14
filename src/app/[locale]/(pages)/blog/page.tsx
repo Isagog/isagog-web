@@ -2,7 +2,7 @@ import { buildPageMetadata } from "@/lib/page-metadata";
 import { getScopedI18n, setStaticParamsLocale } from "@/packages/locales/server";
 import type { Metadata } from "next";
 import { BlogCard } from "./_components/blog-card";
-import { TechnicalInsights } from "./_components/technical-insights";
+import { TechnicalInsights } from "@/app/_components/custom/technical-insights";
 
 export async function generateMetadata({
   params,

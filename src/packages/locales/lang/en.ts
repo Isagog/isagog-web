@@ -355,6 +355,114 @@ export default {
     explorerTitle: "Explore the Isagog platform",
     mobileNotice: "The interactive platform diagram isn't available on small screens.",
     mobileCta: "Visit this page from a tablet or computer to explore it",
+    deepDive: {
+      nav: {
+        label: "IN DEPTH",
+        costruzione: "Building the graph",
+        interrogazione: "Querying the graph",
+        agenti: "The agents",
+      },
+      costruzione: {
+        eyebrow: "IN DEPTH 01 · BUILDING THE GRAPH",
+        titleLine1: "From sources to graph,",
+        titleEm: "one fact at a time.",
+        lead: "Every proposed fact carries its origin with it. Nothing enters the graph without a human decision.",
+        p1: "The knowledge graph is built from what the organization already has: databases, catalogues, archives, documents. The sources differ in form, but the procedure is the same: the domain [ontology](onto:) says what to look for, the agents find it and propose it, your experts decide what goes in.",
+        p2: "When importing or extracting, before anything is written each entity is compared with those already in the graph: recognised, new or ambiguous. Proposals are checked against the model's constraints and presented for review, with a preview of what will change. Repeating an import duplicates nothing.",
+        src1: {
+          title: "Structured sources",
+          body: "Databases, management systems, tables. They stay where they are: columns are linked to the ontology's classes and properties, and the link is live, so a correction in the source system reaches the answers without re-extracting anything. Ontologies and data already in RDF are imported directly.",
+          result: "A live link, no copies",
+        },
+        src2: {
+          title: "Semi-structured sources",
+          body: "Records, spreadsheets, JSON, XML, PDF catalogues. An agent derives an intermediate structure that can be checked and corrected; the import reconciles entities with those already known.",
+          result: "Reconciliation with preview",
+        },
+        src3: {
+          title: "Textual sources",
+          body: "Documents, articles, reports. An analysis agent, guided by the ontology and by what the graph already holds, extracts statements from the text, each with the passage it comes from, and groups them by entity.",
+          result: "Every fact with its source passage",
+        },
+        framesLabel: "FRAMES: SITUATIONS AND THEIR ROLES",
+        framesTitle: "A text doesn't list facts: it tells of situations.",
+        framesP1: "A text seldom says “X is the author of Y”. It tells of someone who buys, lends, restores, diagnoses, treats. To capture these situations we use frames: event schemas with their roles, that is who acts, on what, where, when, to what end. The idea has a long tradition in linguistics, and Isagog has turned it into an ontology of its own.",
+        framesP2: "Isagog's frame ontology defines a shared inventory of roles, participants and circumstances, the latter organised along Aristotle's four causes: efficient (what brings the event about), material (out of what, or by what means), formal (in what manner) and final (to what end). This choice sets our approach apart: in FrameNet circumstances are an open list that grows frame by frame; the four causes close them into a finite scheme, and keep apart things that are easily confused, such as the cause that brings an event about and the motive that justifies it. Alongside it sits a catalogue of frames with the expressions that evoke them and examples drawn from texts, linked to FrameNet and EventNet-ITA.",
+        frame1: {
+          title: "Recognise",
+          body: "Given a set of frames, the analysers find their occurrences in the text, with the passage and the participants labelled by role.",
+        },
+        frame2: {
+          title: "Discover",
+          body: "On a new corpus, the agents propose frames not yet catalogued, with the roles that complete them, for experts to review.",
+        },
+        frame3: {
+          title: "Consolidate",
+          body: "Proposals emerging from many documents are grouped and merged: the catalogue grows without duplicates.",
+        },
+        frame4: {
+          title: "Converse",
+          body: "A question is a situation too: a dialogue turn is read as an act (question, request, confirmation, correction), with the frames it evokes and the constraints it sets.",
+        },
+        closing: "The graph can also be corrected in writing: a fact, or its negation, stated in natural language becomes a proposed change, to be confirmed before it is applied.",
+      },
+      interrogazione: {
+        eyebrow: "IN DEPTH 02 · QUERYING THE GRAPH",
+        titleLine1: "Questions in natural language,",
+        titleEm: "answers you can retrace.",
+        lead: "The agent doesn't guess the query: it explores the graph until it knows how to write it.",
+        p1: "Whoever queries the graph needs to know neither SPARQL nor the data schema. The question goes to an agent equipped with tools made for the graph, which it uses the way an analyst would: it looks up the entities named, checks which properties they have, tries the paths that connect them, then writes the query and runs it. Semantic similarity search works alongside the graph: it finds the relevant facts even when the question uses different words from the data, and the graph then pins them down and checks them.",
+        p2: "Every step is recorded. The answer comes with its sources, and when the graph doesn't hold the answer, the outcome says so: “I don't know” is a legitimate result, not an error to hide. Conversational agents treat the graph as the authoritative source and turn to outside sources only when the graph is silent, saying so.",
+        q1: {
+          title: "Tools for the graph",
+          body: "Entity and property search, entity description, direct and two-hop relation paths, recurring values of a property, query execution: small, precise functions the model combines.",
+          result: "Functions with an explicit contract",
+        },
+        q2: {
+          title: "Iterative exploration",
+          body: "The agent proceeds step by step: it forms a hypothesis, queries, looks at the result and corrects. If a query comes back empty or the reasoning goes in circles, it is steered back on track, and the number of steps is capped.",
+          result: "Queries built on what the graph contains",
+        },
+        q3: {
+          title: "One call, when that's enough",
+          body: "For well-known domains, a faster agent generates the query in a single pass from the ontology. The tool is chosen to suit the task.",
+          result: "Speed or depth, your choice",
+        },
+        mcpLabel: "LOOKING AHEAD",
+        mcpTitle: "The graph as a service for other agents",
+        mcpBody: "The query tools are already functions with an explicit contract. The natural next step is to expose them through the Model Context Protocol (MCP), the open standard agents use to discover and call external tools: a company assistant or a development environment could then query the graph with the same guarantees.",
+        closing: "In the platform, whoever curates the graph can explore it by keyword or with SPARQL, open an entity's record and correct it in place, or ask a question and see the query it produced.",
+      },
+      agenti: {
+        eyebrow: "IN DEPTH 03 · THE AGENTS",
+        titleLine1: "Agents you describe,",
+        titleEm: "not agents you program.",
+        lead: "An agent is a readable record: instructions, tools, hand-off rules. It is versioned, compared, tested.",
+        p1: "In the platform an agent is a configuration, not a program: the instructions for the model, the tools it may use, the reference documents, the shape of the answer, the rules that say which other agent to hand over to. It is put together in the platform's editor; behind it sits a versioned file that can be compared, exported and rolled back.",
+        p2: "An orchestrator is simply an agent whose rules point to other agents. For museums, for instance, it recognises what the visitor wants and passes the question to the right agent: the one that explains the works, the one that finds the way around, the one with practical information. Other agents work as observers, in parallel, without slowing the answer down.",
+        a1: {
+          title: "A low-code editor",
+          body: "Instructions, tools, resources, structured answers, session context, sub-agents and routing rules are defined from the interface, and a diagram shows how agents hand over to one another. Python tools are uploaded and tested from the same console.",
+        },
+        a2: {
+          title: "A debugging environment",
+          body: "Every request can be followed live: which agent starts, what calls it makes to the model and the tools, where it routes the question, how memory is updated. The flow can be viewed as an animated graph, a tree or a log; events can be inspected and exported, and each agent can be tested on its own.",
+        },
+        a3: {
+          title: "Models and costs under control",
+          body: "Every answer reports its model calls with tokens and cost. A central console manages the model catalogue, the models' roles, fallbacks in case of failure and spending limits.",
+        },
+        a4: {
+          title: "A memory grounded in the ontology",
+          body: "Agents remember the recent conversation and, selectively, what matters about the person they're talking to, but only in terms of the ontology's concepts. Each memory has a salience that fades over time, and can be inspected.",
+        },
+        closing: "Each project is a versioned workspace: agents, tools, ontologies, scheduled tasks and dedicated applications live together, and move together from one environment to another.",
+      },
+      further: {
+        label: "GOING FURTHER",
+        title: "The concepts that guide the reasoning, the machines it runs on.",
+      },
+    },
   },
   textCarousel: {
     dotLabel: "Go to slide {n}",
@@ -405,9 +513,9 @@ export default {
       },
       llmSizing: {
         eyebrow: "Interactive tool · October 2026",
-        title: "On-Prem LLM Sizing Matrix",
+        title: "Which model, on which machine",
         description:
-          "27 open-weight models against 14 hardware configurations, from a desktop GPU to a Blackwell node: what fits in memory and how many tokens per second to expect.",
+          "Keeping AI in-house means choosing a model that fits your hardware. 27 open models against 14 configurations, from a desktop GPU to a Blackwell node: the memory needed and the speed to expect.",
       },
     },
     articles: {
@@ -932,9 +1040,9 @@ export default {
       description: "The thinking behind Isagog's method.",
     },
     llmSizing: {
-      title: "On-Prem LLM Sizing Matrix — Isagog",
+      title: "Which model, on which machine — Isagog",
       description:
-        "Where the current open-weight LLMs fit and roughly how fast they generate, from a 16 GB gaming card to an 8-GPU Blackwell node. Interactive sizing matrix, October 2026.",
+        "Which open models run on your own infrastructure, and how fast, from a 16 GB gaming card to an 8-GPU Blackwell node. Interactive tool, October 2026.",
     },
     contact: {
       title: "Contact — Isagog",

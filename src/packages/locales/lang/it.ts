@@ -356,6 +356,114 @@ export default {
     mobileNotice:
       "Il diagramma interattivo della piattaforma non è disponibile su schermi piccoli.",
     mobileCta: "Visita questa pagina da tablet o computer per esplorarlo",
+    deepDive: {
+      nav: {
+        label: "APPROFONDIMENTI",
+        costruzione: "Costruire il grafo",
+        interrogazione: "Interrogare il grafo",
+        agenti: "Gli agenti",
+      },
+      costruzione: {
+        eyebrow: "APPROFONDIMENTO 01 · COSTRUIRE IL GRAFO",
+        titleLine1: "Dalle fonti al grafo,",
+        titleEm: "un fatto alla volta.",
+        lead: "Ogni fatto proposto porta con sé la sua origine. Nulla entra nel grafo senza una decisione umana.",
+        p1: "Il grafo di conoscenza si costruisce a partire da ciò che l'organizzazione già possiede: banche dati, cataloghi, archivi, documenti. Le fonti hanno forme diverse, ma il procedimento è lo stesso: l'[ontologia](onto:) del dominio dice che cosa cercare, gli agenti lo trovano e lo propongono, i vostri esperti decidono che cosa entra.",
+        p2: "Quando si importa o si estrae, prima di scrivere ogni entità viene confrontata con quelle già presenti nel grafo: riconosciuta, nuova o ambigua. Le proposte sono verificate rispetto ai vincoli del modello e presentate per la revisione, con un'anteprima di ciò che cambierà. Ripetere un'importazione non duplica nulla.",
+        src1: {
+          title: "Fonti strutturate",
+          body: "Banche dati, gestionali, tabelle. Restano dove sono: le colonne vengono collegate alle classi e alle proprietà dell'ontologia, e il collegamento è vivo, così una correzione nel gestionale arriva nelle risposte senza riestrarre nulla. Ontologie e dati già in RDF si importano direttamente.",
+          result: "Collegamento vivo, nessuna copia",
+        },
+        src2: {
+          title: "Fonti semi-strutturate",
+          body: "Schede, fogli di calcolo, JSON, XML, cataloghi in PDF. Un agente ne ricava una struttura intermedia che si può controllare e correggere; l'importazione riconcilia le entità con quelle già note.",
+          result: "Riconciliazione con anteprima",
+        },
+        src3: {
+          title: "Fonti testuali",
+          body: "Documenti, articoli, relazioni. Un agente di analisi, guidato dall'ontologia e da ciò che il grafo già contiene, estrae affermazioni dal testo, ciascuna con il passo da cui proviene, e le raggruppa per entità.",
+          result: "Ogni fatto con il suo passo d'origine",
+        },
+        framesLabel: "I FRAME: LE SITUAZIONI E I LORO RUOLI",
+        framesTitle: "Un testo non elenca fatti: racconta situazioni.",
+        framesP1: "Un testo raramente dice «X è l'autore di Y». Racconta di qualcuno che acquista, presta, restaura, diagnostica, cura. Per cogliere queste situazioni usiamo i frame: schemi di evento con i loro ruoli, cioè chi agisce, su che cosa, dove, quando, con quale scopo. È un'idea con una lunga tradizione in linguistica, che Isagog ha tradotto in un'ontologia propria.",
+        framesP2: "L'ontologia dei frame di Isagog definisce un inventario comune di ruoli, i partecipanti e le circostanze, queste ultime ordinate secondo le quattro cause aristoteliche: efficiente (che cosa produce l'evento), materiale (di che cosa o con quali mezzi), formale (in che modo) e finale (a quale scopo). È una scelta che distingue il nostro approccio: in FrameNet le circostanze sono un elenco aperto, che cresce frame per frame; le quattro cause le chiudono in uno schema finito, e tengono separate cose che si tende a confondere, come la causa che produce un evento e il motivo che lo giustifica. Lo accompagna un catalogo di frame con le espressioni che li evocano e gli esempi tratti dai testi, collegato a FrameNet e a EventNet-ITA.",
+        frame1: {
+          title: "Riconoscere",
+          body: "Dato un insieme di frame, gli analizzatori ne trovano le occorrenze nel testo, con il passo e i partecipanti etichettati per ruolo.",
+        },
+        frame2: {
+          title: "Scoprire",
+          body: "Su un corpus nuovo, gli agenti propongono frame non ancora catalogati, con i ruoli che li completano, per la revisione degli esperti.",
+        },
+        frame3: {
+          title: "Consolidare",
+          body: "Le proposte che emergono da molti documenti vengono raggruppate e fuse: il catalogo cresce senza duplicati.",
+        },
+        frame4: {
+          title: "Dialogare",
+          body: "Anche una domanda è una situazione: un turno di dialogo si legge come atto (domanda, richiesta, conferma, correzione), con i frame che evoca e i vincoli che pone.",
+        },
+        closing: "Il grafo si corregge anche scrivendo: un fatto, o una sua negazione, espresso in linguaggio naturale diventa una modifica proposta, da confermare prima che sia applicata.",
+      },
+      interrogazione: {
+        eyebrow: "APPROFONDIMENTO 02 · INTERROGARE IL GRAFO",
+        titleLine1: "Domande in linguaggio naturale,",
+        titleEm: "risposte che si possono ripercorrere.",
+        lead: "L'agente non tira a indovinare la query: esplora il grafo finché non sa come formularla.",
+        p1: "Chi interroga il grafo non deve conoscere SPARQL né lo schema dei dati. La domanda viene affidata a un agente che dispone di strumenti specifici per il grafo e li usa come farebbe un analista: cerca le entità nominate, guarda quali proprietà hanno, prova i percorsi che le collegano, poi scrive la query e la esegue. Accanto al grafo lavora la ricerca per similarità semantica: trova i fatti pertinenti anche quando la domanda usa parole diverse da quelle dei dati, e il grafo li precisa e li verifica.",
+        p2: "Ogni passo resta registrato. La risposta arriva con le sue fonti, e quando il grafo non contiene la risposta, l'esito lo dice: «non lo so» è un risultato legittimo, non un errore da mascherare. Gli agenti di dialogo trattano il grafo come la fonte autorevole e ricorrono a fonti esterne solo quando il grafo tace, dichiarandolo.",
+        q1: {
+          title: "Strumenti per il grafo",
+          body: "Ricerca di entità e proprietà, descrizione di un'entità, percorsi di relazione diretti e a due passi, valori ricorrenti di una proprietà, esecuzione della query: funzioni piccole e precise, che il modello combina.",
+          result: "Funzioni con un contratto esplicito",
+        },
+        q2: {
+          title: "Esplorazione iterativa",
+          body: "L'agente procede per passi: formula un'ipotesi, interroga, osserva il risultato e corregge. Se una query torna vuota o il ragionamento gira a vuoto viene riportato sulla strada giusta, e il numero di passi ha un limite.",
+          result: "Query costruite su ciò che il grafo contiene",
+        },
+        q3: {
+          title: "Una sola chiamata, quando basta",
+          body: "Per domini ben noti, un agente più rapido genera la query in un solo passaggio a partire dall'ontologia. Si sceglie lo strumento in base al compito.",
+          result: "Velocità o profondità, a scelta",
+        },
+        mcpLabel: "IN PROSPETTIVA",
+        mcpTitle: "Il grafo come servizio per altri agenti",
+        mcpBody: "Gli strumenti di interrogazione sono già funzioni con un contratto esplicito. Il passo naturale è esporli tramite il Model Context Protocol (MCP), lo standard aperto con cui gli agenti scoprono e usano strumenti esterni: così anche un assistente aziendale o un ambiente di sviluppo potranno interrogare il grafo con le stesse garanzie.",
+        closing: "Nella piattaforma, chi cura il grafo può esplorarlo per parole chiave o con SPARQL, aprire la scheda di un'entità e correggerla sul posto, oppure porre una domanda e vedere la query che ne è nata.",
+      },
+      agenti: {
+        eyebrow: "APPROFONDIMENTO 03 · GLI AGENTI",
+        titleLine1: "Agenti che si descrivono,",
+        titleEm: "non che si programmano.",
+        lead: "Un agente è una scheda leggibile: istruzioni, strumenti, regole di passaggio. Si versiona, si confronta, si prova.",
+        p1: "Nella piattaforma un agente è una configurazione, non un programma: le istruzioni per il modello, gli strumenti che può usare, i documenti di riferimento, la forma della risposta, le regole che dicono a quale altro agente passare la mano. Si compone dall'editor della piattaforma; dietro c'è un file versionato, che si può confrontare, esportare e riportare a una versione precedente.",
+        p2: "Un orchestratore è semplicemente un agente le cui regole puntano ad altri agenti. Nel caso dei musei, per esempio, riconosce l'intenzione del visitatore e affida la domanda all'agente adatto: chi spiega le opere, chi orienta negli spazi, chi dà informazioni pratiche. Altri agenti lavorano in osservazione, in parallelo, senza rallentare la risposta.",
+        a1: {
+          title: "Un editor low-code",
+          body: "Istruzioni, strumenti, risorse, risposta strutturata, contesto di sessione, sotto-agenti e regole di instradamento si definiscono dall'interfaccia, e un diagramma mostra come gli agenti si passano la mano. Gli strumenti in Python si caricano e si provano dalla stessa console.",
+        },
+        a2: {
+          title: "Un ambiente di debug",
+          body: "Ogni richiesta si segue in diretta: quale agente parte, quali chiamate fa al modello e agli strumenti, dove instrada la domanda, come si aggiorna la memoria. Il flusso si guarda come grafo animato, come albero o come registro; gli eventi si ispezionano e si esportano, e ogni agente si può provare da solo.",
+        },
+        a3: {
+          title: "Modelli e costi sotto controllo",
+          body: "Ogni risposta riporta le chiamate al modello con i token e il costo. Una console centrale gestisce il catalogo dei modelli, i loro ruoli, le alternative in caso di guasto e i limiti di spesa.",
+        },
+        a4: {
+          title: "Una memoria fondata sull'ontologia",
+          body: "Gli agenti ricordano la conversazione recente e, in modo selettivo, ciò che conta dell'interlocutore, ma solo nei termini dei concetti dell'ontologia. Ogni ricordo ha una rilevanza che decade con il tempo, e si può ispezionare.",
+        },
+        closing: "Ogni progetto è uno spazio di lavoro versionato: agenti, strumenti, ontologie, attività pianificate e applicazioni dedicate stanno insieme, e insieme si spostano da un ambiente all'altro.",
+      },
+      further: {
+        label: "PER ANDARE PIÙ A FONDO",
+        title: "I concetti che guidano il ragionamento, le macchine su cui gira.",
+      },
+    },
   },
   textCarousel: {
     dotLabel: "Vai alla slide {n}",
@@ -408,9 +516,9 @@ export default {
       },
       llmSizing: {
         eyebrow: "Strumento interattivo · Ottobre 2026",
-        title: "Matrice di dimensionamento on-prem degli LLM",
+        title: "Quale modello, su quale macchina",
         description:
-          "27 modelli open-weight a confronto con 14 configurazioni hardware, dalla GPU desktop al nodo Blackwell: cosa ci sta in memoria e a quanti token al secondo.",
+          "Tenere l'IA in casa vuol dire scegliere un modello che stia sul vostro hardware. 27 modelli aperti a confronto con 14 configurazioni, dalla GPU desktop al nodo Blackwell: la memoria che serve e la velocità che ci si può attendere.",
       },
     },
     articles: {
@@ -936,9 +1044,9 @@ export default {
       description: "Il pensiero che sta dietro al metodo di Isagog.",
     },
     llmSizing: {
-      title: "Matrice di dimensionamento on-prem degli LLM — Isagog",
+      title: "Quale modello, su quale macchina — Isagog",
       description:
-        "Dove stanno gli LLM open-weight più recenti e a che velocità generano, da una scheda gaming da 16 GB a un nodo Blackwell da 8 GPU. Matrice interattiva, ottobre 2026.",
+        "Quali modelli aperti girano sulla vostra infrastruttura e a che velocità, da una scheda gaming da 16 GB a un nodo Blackwell da 8 GPU. Strumento interattivo, ottobre 2026.",
     },
     contact: {
       title: "Contatti — Isagog",

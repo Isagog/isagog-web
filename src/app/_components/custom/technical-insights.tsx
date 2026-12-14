@@ -2,6 +2,7 @@ import { LocaleLink } from "@/app/_components/custom/locale-link";
 import { ONTOLOGY_SITE_URL, ontologySiteUrl } from "@/lib/ontology-site";
 import { getCurrentLocale, getScopedI18n } from "@/packages/locales/server";
 import { ArrowUpRight } from "lucide-react";
+import { cn } from "@/lib/utils";
 import type { ReactNode } from "react";
 
 const CARD_CLASS = "group flex flex-col gap-3 rounded-[5px] border border-card-border bg-paper p-6";
@@ -31,9 +32,10 @@ const CardBody = ({ item }: { item: Insight }): ReactNode => (
 /**
  * Technical deep dives: resources that live outside the article list — the
  * ontology minisite (another origin, so a plain anchor with an external-link
- * icon) and the on-prem LLM sizing matrix (a page on this site).
+ * icon) and the on-prem LLM sizing tool (a page on this site). Stacked on the
+ * Insights page; side by side where the platform page closes its deep dives.
  */
-export const TechnicalInsights = async () => {
+export const TechnicalInsights = async ({ layout = "stack" }: { layout?: "stack" | "grid" }) => {
   const t = await getScopedI18n("blog.technical");
   const locale = await getCurrentLocale();
 
@@ -55,7 +57,7 @@ export const TechnicalInsights = async () => {
   ];
 
   return (
-    <div className="flex w-full flex-col gap-5">
+    <div className={cn("w-full gap-5", layout === "grid" ? "grid md:grid-cols-2" : "flex flex-col")}>
       {items.map((item) =>
         item.external ? (
           <a key={item.href} href={item.href} className={CARD_CLASS}>

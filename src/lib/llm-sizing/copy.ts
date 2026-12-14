@@ -111,8 +111,8 @@ export interface SizingCopy {
 
 export const SIZING_COPY: Readonly<Record<Locale, SizingCopy>> = {
   it: {
-    eyebrow: "LLM open-weight · dimensionamento on-prem",
-    title: "Matrice di dimensionamento on-prem degli LLM",
+    eyebrow: "Modelli aperti · sulla vostra infrastruttura",
+    title: "Quale modello, su quale macchina",
     lede: "Dove stanno i modelli open-weight più recenti e a che velocità generano, da una scheda gaming da 16 GB a un nodo Blackwell da 8 GPU. <b>La capacità di memoria decide se un modello ci sta.</b> <b>La banda di memoria decide quanto velocemente scrive.</b> I modelli Mixture-of-Experts separano le due cose: i parametri totali fissano la memoria, quelli attivi fissano la velocità.",
     stamp: {
       month: "Ottobre 2026",
@@ -459,8 +459,8 @@ export const SIZING_COPY: Readonly<Record<Locale, SizingCopy>> = {
     },
   },
   en: {
-    eyebrow: "Open-weight LLMs · on-prem sizing",
-    title: "On-Prem LLM Sizing Matrix",
+    eyebrow: "Open models · on your own infrastructure",
+    title: "Which model, on which machine",
     lede: "Where the current open-weight models fit and roughly how fast they generate, from a 16 GB gaming card to an 8-GPU Blackwell node. <b>Memory capacity decides whether a model fits.</b> <b>Memory bandwidth decides how fast it writes.</b> Mixture-of-experts models split the two: total parameters set the memory, active parameters set the speed.",
     stamp: {
       month: "October 2026",
